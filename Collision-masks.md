@@ -9,7 +9,7 @@ Group 2, Mask 1 & 2
 **Destruction effects** (these don't collide with the player)  
 Group 3, Mask 1 & 3
 
-*Triggers and buttons that don't block**  
+**Triggers and buttons that don't block**  
 Use the sensor type(?)
 
 **Collision-free raycast triggers**  
