@@ -8,7 +8,10 @@ Collision Mask = 1 & 3
 
 **Step 3: Parent all pieces to a central no-collision object**
 
-**Step 4: Set up logic on the parent**  
+**Step 4: Add them to a uniquely-named group**  
+TODO: Splain this
+
+**Step 5: Set up logic on the parent**  
 Add an always sensor with pulse connected to a python module controller with _buildable.main_  
 Add a string property _object_ with the value being the object that spawns when the build is finished.  
 Origin/scale/rotation needs to line up on both objects.
