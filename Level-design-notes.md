@@ -13,5 +13,3 @@ A nice height for the camera navmesh is 13.0 units above the character, but that
 When starting a new level I recommend copying the sandbox and going from there. The blend library addon is already set up and most spawn-able objects are already linked to non-visible layers. Delete whatever you don't need.
 
 For multiplayer to work: There needs to be at least two character instances marked with the **player** property.
-
-Logic bricks get kinda tricky with networked multiplayer. Need to write more on this. Basically you'll have to work from certain predefined properties and scripts while being really careful not to cause sync errors.
