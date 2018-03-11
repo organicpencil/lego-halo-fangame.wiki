@@ -1,6 +1,6 @@
 Doors should be at least 2x player height. Rooms at least 3x.
 
-Consider making a re-usable snapping tileset instead of modeling levels by hand. This will incur extra overhead from draw calls, but we can optimize that later.
+Consider making a re-usable snapping tileset instead of modelling levels by hand. Hurts performance... but makes life much easier.
 
 Make sure collision masks are correct on any object you create. See [[Collision masks]].
 
